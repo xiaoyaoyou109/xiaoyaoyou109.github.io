@@ -275,9 +275,60 @@
 
 <section class="posts-list">
   
-  <div class="empty-state">
-    <p data-i18n="blog.empty">这里还没有内容。</p>
-  </div>
+  
+  
+  <article class="post-card">
+  <a class="post-card-link has-image" href="/post/winmerge-free-open-source-file-difference-comparison-tool/">
+    <div class="post-card-body">
+      <h2 class="post-card-title">WinMerge 免费开源文件（夹）内容差异对比工具</h2>
+
+      <div class="post-card-excerpt" data-decode-entities="true">
+        
+          说到文件内容对比工具，很多读者可能首先想到 Beyond Compare。不过 Beyond Compare 是一款收费软件，而小白今天给大家分享的是一款适用于 Windows 的开源免费差异对比及合并工具——WinMerge。
+WinMerge 特性
+WinMerge 对于确认以及合并项目版本之间&amp;hellip;
+        
+      </div>
+
+      <div class="post-card-meta">
+        <time class="meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          2026-11-29
+        </time>
+        
+          
+            
+              <span class="meta-item taxon-meta-item taxon-meta-item--tag">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 11 3.83A2 2 0 0 0 9.59 3H4a1 1 0 0 0-1 1v5.59A2 2 0 0 0 3.83 11l9.58 9.59a2 2 0 0 0 2.83 0l4.35-4.35a2 2 0 0 0 0-2.83Z"/><path d="M7 7h.01"/></svg>
+                <span>Windows</span>
+              </span>
+            
+          
+        
+        
+          
+            
+              <span class="meta-item taxon-meta-item taxon-meta-item--category">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>
+                <span>默认分类</span>
+              </span>
+            
+          
+        
+        
+      </div>
+    </div>
+
+    
+    <div class="post-card-image-wrap">
+      <img class="post-card-image is-loading" src="https://img.alicdn.com/imgextra/i4/290936782/O1CN01BkZBwWnXBCI0p6iA_!!290936782.webp" alt="WinMerge 免费开源文件（夹）内容差异对比工具" loading="lazy">
+    </div>
+    
+  </a>
+</article>
+
+  
+  
   
 </section>
 
@@ -319,7 +370,13 @@
     <h2 class="panel-section-title" data-i18n="panel.recent">RECENTLY UPDATED</h2>
     <div class="aside-list" data-recent-list>
       
-        <div class="aside-empty" data-i18n="panel.noRecent">暂无文章</div>
+        
+          
+          <a class="aside-item" href="/post/winmerge-free-open-source-file-difference-comparison-tool/">
+            <span class="aside-item-text">WinMerge 免费开源文件（夹）内容差异对比工具</span>
+          </a>
+          
+        
       
     </div>
   </section>
@@ -327,6 +384,12 @@
   <section class="panel-section">
     <h2 class="panel-section-title" data-i18n="panel.tags">TAGS</h2>
     <div class="panel-tags">
+      
+        
+          
+          <a class="tag-pill" href="/tag/Windows/">#Windows</a>
+          
+        
       
     </div>
   </section>
@@ -363,6 +426,21 @@
 
 <div id="search-source" hidden>
   
+    
+    <article
+      class="search-source-item"
+      data-link="/post/winmerge-free-open-source-file-difference-comparison-tool/"
+      data-date="2026-11-29"
+    >
+      <h3 class="search-source-title">WinMerge 免费开源文件（夹）内容差异对比工具</h3>
+      <p class="search-source-abstract">
+        
+          说到文件内容对比工具，很多读者可能首先想到 Beyond Compare。不过 Beyond Compare 是一款收费软件，而小白今天给大家分享的是一款适用于 Windows 的开源免费差异对...
+        
+      </p>
+    </article>
+    
+  
 </div>
 
 <script src="/scripts/i18n-boot.js"></script>
@@ -371,6 +449,38 @@
 
 <!-- KaTeX math rendering removed to match cactus rendering behavior -->
 
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('a[href]').forEach(function (link) {
+    let url;
+
+    try {
+      url = new URL(link.href, location.href);
+    } catch (e) {
+      return;
+    }
+
+    // 仅处理外部 HTTP/HTTPS 链接
+    if (
+      /^https?:$/.test(url.protocol) &&
+      url.hostname !== location.hostname
+    ) {
+      link.target = '_blank';
+
+      // 保留原有 rel 属性
+      const rel = new Set(
+        link.rel.toLowerCase().split(/\s+/).filter(Boolean)
+      );
+
+      // 增加安全属性，不影响原有 SEO 属性
+      rel.add('noopener');
+
+      link.rel = [...rel].join(' ');
+    }
+  });
+});
+</script>
 
 
 <script>console.log("\n%c ✦ Gridea Pro v1.3.0-beta.2 %c · Theme: Chirpy-Gridea v1.0.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
