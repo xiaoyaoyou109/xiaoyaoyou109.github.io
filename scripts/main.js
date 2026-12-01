@@ -52,8 +52,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
   document.querySelectorAll('.post-card-image, .post-hero img, .post-content img, .prose img, .avatar-img, .friend-card-avatar').forEach(handleImageLoad);
 
-
-
   // renderRecentUpdates(); // Removed to let Jinja2 handle it directly
 
   // --- Theme Toggle Logic ---

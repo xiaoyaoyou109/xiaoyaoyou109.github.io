@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>小白书签</title>
+    <link>https://xiaoyaoyou109.github.io/</link>
+    <description>分享应用软件、网络资源等等</description>
+    <language>zh-cn</language>
+    <generator>Gridea Pro</generator>
+    <lastBuildDate>Tue, 01 Dec 2026 09:36:49 +0800</lastBuildDate>
+    <atom:link href="https://xiaoyaoyou109.github.io/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>bookget 古籍电子书下载工具，支持 50+ 数字图书馆</title>
+      <link>https://xiaoyaoyou109.github.io/post/bookget/</link>
+      <guid isPermaLink="true">https://xiaoyaoyou109.github.io/post/bookget/</guid>
+      <pubDate>Mon, 30 Nov 2026 21:09:43 +0800</pubDate>
+      <description><![CDATA[<p>喜欢阅读收藏古籍的读者有福了！今天推荐一款可以下载50多个数字图书馆电子书，且提供了 Windows、Linux、MacOS 多平台支持的下载工具——bookget。</p>
+<p>大家都知道，由于古籍年代久远，一般也不存在什么版权问题。世界上很多数字图书馆都会把古籍作为公益项目，在网站免费开放给公众在线阅读。不过有时我们可能更希望可以下载下来进行收藏，那怎么办呢？今天给大家介绍的这款下载器，就正好解决了这一&hellip;</p>
+]]></description>
+      <category>macOS</category>
+      <category>Windows</category>
+      <category>Linux</category>
+    </item>
+    <item>
+      <title>WinMerge 免费开源文件（夹）内容差异对比工具</title>
+      <link>https://xiaoyaoyou109.github.io/post/winmerge/</link>
+      <guid isPermaLink="true">https://xiaoyaoyou109.github.io/post/winmerge/</guid>
+      <pubDate>Sun, 29 Nov 2026 06:03:15 +0800</pubDate>
+      <description><![CDATA[<p>说到文件内容对比工具，很多读者可能首先想到 <a href="https://www.1itao.com/beyond-compare.html">Beyond Compare</a>。不过 Beyond Compare 是一款收费软件，而小白今天给大家分享的是一款适用于 Windows 的开源免费差异对比及合并工具——WinMerge。</p>
+<h2 id="winmerge-">WinMerge 特性</h2>
+<p>WinMerge 对于确认以及合并项目版本之间&hellip;</p>
+]]></description>
+      <category>Windows</category>
+      <enclosure url="https://img.alicdn.com/imgextra/i4/290936782/O1CN01BkZBwWnXBCI0p6iA_!!290936782.webp" length="0" type="image/webp"></enclosure>
+    </item>
+  </channel>
+</rss>
