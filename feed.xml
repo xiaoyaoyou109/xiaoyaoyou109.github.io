@@ -6,8 +6,17 @@
     <description>分享应用软件、网络资源等等</description>
     <language>zh-cn</language>
     <generator>Gridea Pro</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 09:36:49 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:17:22 +0800</lastBuildDate>
     <atom:link href="https://xiaoyaoyou109.github.io/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Kindle 越狱后使用 File Browser 插件网页无线传输管理文件 &amp; 压缩 TXT 文档体积方法</title>
+      <link>https://xiaoyaoyou109.github.io/post/kindle-filebrowser/</link>
+      <guid isPermaLink="true">https://xiaoyaoyou109.github.io/post/kindle-filebrowser/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:17:22 +0800</pubDate>
+      <description><![CDATA[<p>Kindle 电子书阅读器原生系统传输文件不便，以常用的邮箱和 USB 数据线传输来说。邮箱推送文件很多时候会发送失败（对文件格式和大小亦有要求），而用数据线则需要用电脑等设备辅助。因此，很多人选择给 kindle 越狱以增强功能，实现便捷管理设备文件等目的。Kindle 越狱成功并安装 KUAL 插件启动器后，安装 File Browser 插件即可通过网页便捷地管理 Kindle 上的文件了。&hellip;</p>
+]]></description>
+      <enclosure url="https://pic.rmb.bdstatic.com/bjh/user/f54e8180745be57366ce16ba8f0ab5af.png" length="0" type="image/png"></enclosure>
+    </item>
     <item>
       <title>bookget 古籍电子书下载工具，支持 50+ 数字图书馆</title>
       <link>https://xiaoyaoyou109.github.io/post/bookget/</link>
@@ -26,7 +35,7 @@
       <guid isPermaLink="true">https://xiaoyaoyou109.github.io/post/winmerge/</guid>
       <pubDate>Sun, 29 Nov 2026 06:03:15 +0800</pubDate>
       <description><![CDATA[<p>说到文件内容对比工具，很多读者可能首先想到 <a href="https://www.1itao.com/beyond-compare.html">Beyond Compare</a>。不过 Beyond Compare 是一款收费软件，而小白今天给大家分享的是一款适用于 Windows 的开源免费差异对比及合并工具——WinMerge。</p>
-<h2 id="winmerge-">WinMerge 特性</h2>
+<h2 id="winmerge-特性">WinMerge 特性</h2>
 <p>WinMerge 对于确认以及合并项目版本之间&hellip;</p>
 ]]></description>
       <category>Windows</category>

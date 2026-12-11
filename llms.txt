@@ -2,9 +2,13 @@
 
 > 分享应用软件、网络资源等等
 
-## 默认分类
+## 软件应用
 
-默认分类
+软件应用
 
 - [bookget 古籍电子书下载工具，支持 50+ 数字图书馆](https://xiaoyaoyou109.github.io/post/bookget/): 喜欢阅读收藏古籍的读者有福了！今天推荐一款可以下载50多个数字图书馆电子书，且提供了 Windows、Linux、MacOS 多平台支持的下载工具——bookget。 大家都知道，由于古籍年代久远，一般也不存在什么版权问题。世界上很多数字图书馆都会把古籍作为公益项目，在网站免费开放给公众在线阅读。不过有时我们可能更希望可以下载下来进行收藏，那怎么办呢？今天给大家介绍的这款下载器，就正好解决了这一&hellip;
 - [WinMerge 免费开源文件（夹）内容差异对比工具](https://xiaoyaoyou109.github.io/post/winmerge/): 说到文件内容对比工具，很多读者可能首先想到 Beyond Compare。不过 Beyond Compare 是一款收费软件，而小白今天给大家分享的是一款适用于 Windows 的开源免费差异对比及合并工具——WinMerge。 WinMerge 特性 WinMerge 对于确认以及合并项目版本之间&hellip;
+
+## 其他文章
+
+- [Kindle 越狱后使用 File Browser 插件网页无线传输管理文件 & 压缩 TXT 文档体积方法](https://xiaoyaoyou109.github.io/post/kindle-filebrowser/): Kindle 电子书阅读器原生系统传输文件不便，以常用的邮箱和 USB 数据线传输来说。邮箱推送文件很多时候会发送失败（对文件格式和大小亦有要求），而用数据线则需要用电脑等设备辅助。因此，很多人选择给 kindle 越狱以增强功能，实现便捷管理设备文件等目的。Kindle 越狱成功并安装 KUAL 插件启动器后，安装 File Browser 插件即可通过网页便捷地管理 Kindle 上的文件了。&hellip;
