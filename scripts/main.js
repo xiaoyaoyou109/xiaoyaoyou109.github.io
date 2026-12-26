@@ -148,6 +148,7 @@ document.addEventListener('DOMContentLoaded', function() {
   const searchInput = document.getElementById('search-input');
   const searchResults = document.getElementById('search-results');
   const recentList = document.querySelector('[data-recent-list]');
+  let activeSearchIndex = -1;
 
   let siteIndexPromise = null;
   const loadSiteIndex = async () => {
@@ -223,6 +224,13 @@ document.addEventListener('DOMContentLoaded', function() {
 
   const openSearch = () => {
     if (searchModal) {
+      activeSearchIndex = -1;
+      if (searchResults) {
+        searchResults.querySelectorAll('.search-result-item.is-active').forEach((item) => {
+          item.classList.remove('is-active');
+          item.setAttribute('aria-selected', 'false');
+        });
+      }
       searchModal.classList.add('is-visible');
       document.body.style.overflow = 'hidden';
       setTimeout(() => searchInput.focus(), 50);
@@ -231,6 +239,13 @@ document.addEventListener('DOMContentLoaded', function() {
 
   const closeSearch = () => {
     if (searchModal) {
+      activeSearchIndex = -1;
+      if (searchResults) {
+        searchResults.querySelectorAll('.search-result-item.is-active').forEach((item) => {
+          item.classList.remove('is-active');
+          item.setAttribute('aria-selected', 'false');
+        });
+      }
       searchModal.classList.remove('is-visible');
       document.body.style.overflow = '';
     }
@@ -250,56 +265,208 @@ document.addEventListener('DOMContentLoaded', function() {
 
   // Keyboard shortcuts
   document.addEventListener('keydown', (e) => {
-    if (e.key === '/' && !searchModal.classList.contains('is-visible') && 
-        e.target.tagName !== 'INPUT' && e.target.tagName !== 'TEXTAREA') {
+    const isSearchVisible = searchModal && searchModal.classList.contains('is-visible');
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      if (!isSearchVisible) openSearch();
+      return;
+    }
+
+    const target = e.target;
+    const isEditable = target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable);
+    if (e.key === '/' && !isSearchVisible && !isEditable) {
       e.preventDefault();
       openSearch();
     }
-    if (e.key === 'Escape' && searchModal.classList.contains('is-visible')) {
+    if (e.key === 'Escape' && isSearchVisible) {
       closeSearch();
     }
   });
 
+  if (searchModal) {
+    searchModal.addEventListener('keydown', (e) => {
+      if (e.key === 'Tab') {
+        const focusableItems = Array.from(searchModal.querySelectorAll(
+          'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+        )).filter((item) => !item.hidden && item.getAttribute('aria-hidden') !== 'true');
+
+        if (!focusableItems.length) {
+          e.preventDefault();
+          return;
+        }
+
+        const firstItem = focusableItems[0];
+        const lastItem = focusableItems[focusableItems.length - 1];
+        if (e.shiftKey && (document.activeElement === firstItem || !searchModal.contains(document.activeElement))) {
+          e.preventDefault();
+          lastItem.focus();
+        } else if (!e.shiftKey && (document.activeElement === lastItem || !searchModal.contains(document.activeElement))) {
+          e.preventDefault();
+          firstItem.focus();
+        }
+      } else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        const items = searchResults ? searchResults.querySelectorAll('.search-result-item') : [];
+        if (!items.length) return;
+        e.preventDefault();
+        const direction = e.key === 'ArrowDown' ? 1 : -1;
+        setActiveSearchResult(activeSearchIndex + direction);
+      } else if (e.key === 'Enter' && (activeSearchIndex >= 0 || document.activeElement === searchInput)) {
+        if (openActiveSearchResult()) e.preventDefault();
+      }
+    });
+  }
+
   // Search Logic
   const searchSourceItems = Array.from(document.querySelectorAll('.search-source-item'));
-  const searchPosts = searchSourceItems.map((item) => ({
+  const fallbackSearchPosts = searchSourceItems.map((item) => ({
     title: (item.querySelector('.search-source-title') || {}).textContent || '',
     link: item.getAttribute('data-link') || '',
     date: item.getAttribute('data-date') || '',
-    abstract: (item.querySelector('.search-source-abstract') || {}).textContent || ''
+    abstract: (item.querySelector('.search-source-abstract') || {}).textContent || '',
+    content: '',
+    tags: []
   }));
+
+  const searchText = (value) => {
+    const text = String(value || '');
+    if (!/<[a-z][^>]*>/i.test(text)) return text;
+    const container = document.createElement('div');
+    container.innerHTML = text;
+    return container.textContent || container.innerText || '';
+  };
+
+  let searchPostsPromise = null;
+  const getSearchPosts = () => {
+    if (!searchPostsPromise) {
+      searchPostsPromise = loadSiteIndex().then((posts) => {
+        if (!Array.isArray(posts) || !posts.some((post) => post.content || post.abstract || post.description)) {
+          return fallbackSearchPosts;
+        }
+
+        return posts.map((post) => ({
+          title: searchText(post.title),
+          link: post.link || '',
+          date: post.dateFormat || post.date || post.updated || '',
+          content: searchText(post.content || post.abstract || post.description || '').replace(/\s+/g, ' ').trim(),
+          abstract: searchText(post.abstract || post.description || post.content || '').replace(/\s+/g, ' ').trim().slice(0, 180),
+          tags: Array.isArray(post.tags)
+            ? post.tags.map((tag) => searchText(typeof tag === 'string' ? tag : (tag.name || tag.title || '')))
+            : []
+        }));
+      }).catch(() => fallbackSearchPosts);
+    }
+    return searchPostsPromise;
+  };
+
+  const scoreSearchPost = (post, query) => {
+    const title = String(post.title || '').toLowerCase();
+    const content = String(post.content || '').toLowerCase();
+    const abstract = String(post.abstract || '').toLowerCase();
+    const titleIndex = title.indexOf(query);
+    const contentIndex = content.indexOf(query);
+    const abstractIndex = abstract.indexOf(query);
+    const tags = Array.isArray(post.tags) ? post.tags : [];
+    const tagMatch = tags.some((tag) => String(tag || '').toLowerCase().includes(query));
+
+    if (titleIndex < 0 && contentIndex < 0 && abstractIndex < 0 && !tagMatch) return null;
+
+    let score = 0;
+    if (titleIndex >= 0) score += 10 * (1 + 1 / (1 + titleIndex));
+    if (tagMatch) score += 5;
+    if (contentIndex >= 0) score += 1 * (1 + 1 / (1 + contentIndex));
+    else if (abstractIndex >= 0) score += 1 * (1 + 1 / (1 + abstractIndex));
+    return { score, titleIndex, contentIndex };
+  };
+
+  const highlightSearchMatch = (text, index, length) => {
+    if (index < 0) return escapeHtml(text);
+    return escapeHtml(text.slice(0, index))
+      + '<mark>' + escapeHtml(text.slice(index, index + length)) + '</mark>'
+      + escapeHtml(text.slice(index + length));
+  };
+
+  const buildSearchExcerpt = (post, query, contentIndex) => {
+    const content = String(post.content || post.abstract || '').replace(/\s+/g, ' ').trim();
+    const matchAt = contentIndex >= 0 ? contentIndex : content.toLowerCase().indexOf(query);
+    const start = matchAt >= 0 ? Math.max(0, matchAt - 40) : 0;
+    const end = matchAt >= 0
+      ? Math.min(content.length, matchAt + query.length + 40)
+      : Math.min(content.length, 120);
+    const excerpt = content.slice(start, end);
+    const body = matchAt >= 0
+      ? escapeHtml(content.slice(start, matchAt))
+        + '<mark>' + escapeHtml(content.slice(matchAt, matchAt + query.length)) + '</mark>'
+        + escapeHtml(content.slice(matchAt + query.length, end))
+      : escapeHtml(excerpt);
+    return (start > 0 ? '…' : '') + body + (end < content.length ? '…' : '');
+  };
+
+  const setActiveSearchResult = (nextIndex) => {
+    const items = searchResults ? Array.from(searchResults.querySelectorAll('.search-result-item')) : [];
+    if (!items.length) return false;
+
+    if (activeSearchIndex >= 0 && activeSearchIndex < items.length) {
+      items[activeSearchIndex].classList.remove('is-active');
+      items[activeSearchIndex].setAttribute('aria-selected', 'false');
+    }
+
+    activeSearchIndex = (nextIndex + items.length) % items.length;
+    items[activeSearchIndex].classList.add('is-active');
+    items[activeSearchIndex].setAttribute('aria-selected', 'true');
+    items[activeSearchIndex].scrollIntoView({ block: 'nearest' });
+    return true;
+  };
+
+  const openActiveSearchResult = () => {
+    const items = searchResults ? searchResults.querySelectorAll('.search-result-item') : [];
+    if (!items.length) return false;
+    const item = items[activeSearchIndex >= 0 ? activeSearchIndex : 0];
+    if (!item || !item.href) return false;
+    window.location.href = item.href;
+    return true;
+  };
 
   renderRecentUpdates();
 
+  let searchDebounceTimer = null;
   if (searchInput) {
     searchInput.addEventListener('input', (e) => {
       const query = e.target.value.toLowerCase().trim();
+      window.clearTimeout(searchDebounceTimer);
       if (!query) {
+        activeSearchIndex = -1;
         const currentLang = getLanguage();
         searchResults.innerHTML = '<div class="search-no-results">' + messages[currentLang]['search.empty'] + '</div>';
         return;
       }
 
-      const filtered = searchPosts.filter(post => 
-        post.title.toLowerCase().includes(query) || 
-        post.abstract.toLowerCase().includes(query)
-      );
+      searchDebounceTimer = window.setTimeout(async () => {
+        const searchPosts = await getSearchPosts();
+        if (searchInput.value.toLowerCase().trim() !== query) return;
 
-      if (filtered.length > 0) {
-        searchResults.innerHTML = filtered.map(post => `
-          <a href="${post.link}" class="search-result-item">
-            <div class="search-result-title">${post.title}</div>
-            <div class="search-result-meta">${post.date}</div>
-            <div class="search-result-abstract">${post.abstract}</div>
-          </a>
-        `).join('');
-      } else {
-        const currentLang = getLanguage();
-        const noResultsText = currentLang === 'zh'
-          ? `没有找到与 "${query}" 相关的结果`
-          : `No results found for "${query}"`;
-        searchResults.innerHTML = `<div class="search-no-results">${noResultsText}</div>`;
-      }
+        const filtered = searchPosts.map((post) => ({ post, match: scoreSearchPost(post, query) }))
+          .filter((result) => result.match)
+          .sort((a, b) => b.match.score - a.match.score || parsePostTime(b.post) - parsePostTime(a.post));
+
+        if (filtered.length > 0) {
+          searchResults.innerHTML = filtered.map(({ post, match }) => `
+            <a href="${escapeHtml(post.link)}" class="search-result-item" role="option" aria-selected="false">
+              <div class="search-result-title">${highlightSearchMatch(post.title, match.titleIndex, query.length)}</div>
+              <div class="search-result-meta">${escapeHtml(post.date)}</div>
+              <div class="search-result-abstract">${buildSearchExcerpt(post, query, match.contentIndex)}</div>
+            </a>
+          `).join('');
+          activeSearchIndex = -1;
+        } else {
+          activeSearchIndex = -1;
+          const currentLang = getLanguage();
+          const safeQuery = escapeHtml(query);
+          const noResultsText = currentLang === 'zh'
+            ? `没有找到与 "${safeQuery}" 相关的结果`
+            : `No results found for "${safeQuery}"`;
+          searchResults.innerHTML = `<div class="search-no-results">${noResultsText}</div>`;
+        }
+      }, 150);
     });
   }
 

@@ -32,6 +32,9 @@
       'search.select': '选择',
       'search.navigate': '切换',
       'search.close': '关闭',
+      'search.open': '打开搜索',
+      'search.focus': '面板内移动焦点',
+      'search.results': '搜索结果',
       'tags.countPrefix': '站点共有',
       'tags.countSuffix': '个标签',
       'tags.empty': '还没有标签。',
@@ -60,6 +63,8 @@
       'post.codeCollapse': '收起代码',
       'post.bilibiliTitle': '哔哩哔哩视频',
       'toc.title': '目录',
+      'toc.open': '打开文章目录',
+      'toc.close': '收起文章目录',
       'notes.title': '闪念',
       'notes.description': '记录灵感、片段和不想单独发成长文的小想法。',
       'notes.placeholderOne': '把今天突然想到的点子、碎片记录放在这里。',
@@ -110,6 +115,9 @@
       'search.select': 'Select',
       'search.navigate': 'Navigate',
       'search.close': 'Close',
+      'search.open': 'Open search',
+      'search.focus': 'Move focus within panel',
+      'search.results': 'Search results',
       'tags.countPrefix': 'There are',
       'tags.countSuffix': 'tags',
       'tags.empty': 'No tags yet.',
@@ -138,6 +146,8 @@
       'post.codeCollapse': 'Collapse code',
       'post.bilibiliTitle': 'Bilibili video',
       'toc.title': 'Table of Contents',
+      'toc.open': 'Open table of contents',
+      'toc.close': 'Close table of contents',
       'notes.title': 'Notes',
       'notes.description': 'A place for quick thoughts, fragments, and ideas that do not need a full post.',
       'notes.placeholderOne': 'Capture quick ideas, tiny updates, and writing fragments here.',
@@ -219,6 +229,8 @@
     if (searchHints[0]) searchHints[0].innerHTML = '<kbd>↵</kbd> ' + dict['search.select'];
     if (searchHints[1]) searchHints[1].innerHTML = '<kbd>↑↓</kbd> ' + dict['search.navigate'];
     if (searchHints[2]) searchHints[2].innerHTML = '<kbd>Esc</kbd> ' + dict['search.close'];
+    if (searchHints[3]) searchHints[3].innerHTML = '<kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>K</kbd> ' + dict['search.open'];
+    if (searchHints[4]) searchHints[4].innerHTML = '<kbd>Tab</kbd>/<kbd>Shift</kbd>+<kbd>Tab</kbd> ' + dict['search.focus'];
 
     setLanguageLabel(lang);
   };

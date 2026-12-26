@@ -6,8 +6,47 @@
     <description>分享应用软件、网络资源等等</description>
     <language>zh-cn</language>
     <generator>Gridea Pro</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 18:16:51 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:50:51 +0800</lastBuildDate>
     <atom:link href="https://xiaoyaoyou109.github.io/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>iPhone 苹果手机 iOS 免越狱降级下载安装 App Store 任意历史老旧版本应用</title>
+      <link>https://xiaoyaoyou109.github.io/post/ios-app-older-version/</link>
+      <guid isPermaLink="true">https://xiaoyaoyou109.github.io/post/ios-app-older-version/</guid>
+      <pubDate>Sat, 19 Dec 2026 08:50:51 +0800</pubDate>
+      <description><![CDATA[<p>许多有“强迫症”的人，看到苹果应用商店软件更新提示，就会忍不住点击“更新”。但软件升级后，不一定会更好用。相反，有时更新后，软件反而变得越来越臃肿卡顿，甚至由原来免费变成收费应用。那有没有后悔药呢？当然，下面就教大家怎么免越狱从 iOS App Store 下载任意版本号应用。</p>
+<h2 id="准备工具">准备工具</h2>
+<p>下载（安装）以下三款 Windows 电脑软件：</p>
+<ol>
+<li>iOS旧版应用下载（iOS任意版本号APP&hellip;</li>
+</ol>
+]]></description>
+      <category>Windows</category>
+      <category>iOS</category>
+      <enclosure url="https://img.alicdn.com/imgextra/i4/290936782/O1CN01V6U09B1zyDFDM255P_!!290936782.webp" length="0" type="image/webp"></enclosure>
+    </item>
+    <item>
+      <title>纯真IP地址数据库 v20261216 离线查询文件 QQWry.DAT 最版绿色版下载</title>
+      <link>https://xiaoyaoyou109.github.io/post/cz88-net/</link>
+      <guid isPermaLink="true">https://xiaoyaoyou109.github.io/post/cz88-net/</guid>
+      <pubDate>Sat, 19 Dec 2026 08:07:31 +0800</pubDate>
+      <description><![CDATA[<p>纯真从 2005 年开始发布免费的IP库。为中国互联网行业提供了高质量的网络空间地理数据库。纯真 IP 库创立至今已服务超过 16 万企业和软件开发者，在中国互联网发展历史上留下广泛的印迹。</p>
+<p>⌈纯真IP地址数据库⌋ 官方版拥有海量数据，不论是中国电信、中国联通、长城宽带等等，纯真 IP 数据库都能提供最新最准确的IP地址数据。它是一款简单实用的 IP 地址查询工具，通过该软件，您可以输入 IP &hellip;</p>
+]]></description>
+      <category>Windows</category>
+      <enclosure url="https://img.alicdn.com/imgextra/i3/1880318439/O1CN01q9G1W52CD7OCrdXnw_!!1880318439.webp" length="0" type="image/webp"></enclosure>
+    </item>
+    <item>
+      <title>Gridea 等静态博客网站开启 Cloudflare 代理后如何优化配置？</title>
+      <link>https://xiaoyaoyou109.github.io/post/gridea-cloudflare/</link>
+      <guid isPermaLink="true">https://xiaoyaoyou109.github.io/post/gridea-cloudflare/</guid>
+      <pubDate>Sat, 12 Dec 2026 17:27:44 +0800</pubDate>
+      <description><![CDATA[<p>很多人选择使用静态博客，其中一个重要因素大概就是其支持 Serverless（无服务器 / 免服务器）静态托管建站。而为了将白嫖精神贯彻到底，也会同步使用赛博大善人 Cloudflare 提供的域名托管代理 &amp; Cloudflare Pages 等服务。</p>
+<p>那么， 在网站启用了 Cloudflare CDN（小黄云）等相关服务后，适宜做哪些设置来完善站点功能呢？由于静态博客的 HTML、CSS、J&hellip;</p>
+]]></description>
+      <category>Gridea</category>
+      <category>Cloudflare</category>
+      <enclosure url="https://img.alicdn.com/imgextra/i4/290936782/O1CN01x7YQY5pikwB1pIGZ_!!290936782.webp" length="0" type="image/webp"></enclosure>
+    </item>
     <item>
       <title>MediaCreationTool &amp; DefenderUI：恢复卸载删除的 Windows 安全中心并让它更好用</title>
       <link>https://xiaoyaoyou109.github.io/post/mediacreationtool-defenderui/</link>
@@ -25,6 +64,7 @@
       <pubDate>Fri, 11 Dec 2026 16:17:22 +0800</pubDate>
       <description><![CDATA[<p>Kindle 电子书阅读器原生系统传输文件不便，以常用的邮箱和 USB 数据线传输来说。邮箱推送文件很多时候会发送失败（对文件格式和大小亦有要求），而用数据线则需要用电脑等设备辅助。因此，很多人选择给 kindle 越狱以增强功能，实现便捷管理设备文件等目的。Kindle 越狱成功并安装 KUAL 插件启动器后，安装 File Browser 插件即可通过网页便捷地管理 Kindle 上的文件了。&hellip;</p>
 ]]></description>
+      <category>Kindle</category>
       <enclosure url="https://pic.rmb.bdstatic.com/bjh/user/f54e8180745be57366ce16ba8f0ab5af.png" length="0" type="image/png"></enclosure>
     </item>
     <item>

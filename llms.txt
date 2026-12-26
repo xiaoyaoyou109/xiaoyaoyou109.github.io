@@ -6,7 +6,13 @@
 
 软件应用
 
+- [iPhone 苹果手机 iOS 免越狱降级下载安装 App Store 任意历史老旧版本应用](https://xiaoyaoyou109.github.io/post/ios-app-older-version/): 许多有“强迫症”的人，看到苹果应用商店软件更新提示，就会忍不住点击“更新”。但软件升级后，不一定会更好用。相反，有时更新后，软件反而变得越来越臃肿卡顿，甚至由原来免费变成收费应用。那有没有后悔药呢？当然，下面就教大家怎么免越狱从 iOS App Store 下载任意版本号应用。 准备工具 下载（安装）以下三款 Windows 电脑软件： iOS旧版应用下载（iOS任意版本号APP&hellip;
+- [纯真IP地址数据库 v20261216 离线查询文件 QQWry.DAT 最版绿色版下载](https://xiaoyaoyou109.github.io/post/cz88-net/): 纯真从 2005 年开始发布免费的IP库。为中国互联网行业提供了高质量的网络空间地理数据库。纯真 IP 库创立至今已服务超过 16 万企业和软件开发者，在中国互联网发展历史上留下广泛的印迹。 ⌈纯真IP地址数据库⌋ 官方版拥有海量数据，不论是中国电信、中国联通、长城宽带等等，纯真 IP 数据库都能提供最新最准确的IP地址数据。它是一款简单实用的 IP 地址查询工具，通过该软件，您可以输入 IP &hellip;
 - [MediaCreationTool & DefenderUI：恢复卸载删除的 Windows 安全中心并让它更好用](https://xiaoyaoyou109.github.io/post/mediacreationtool-defenderui/): 很多读者在电脑安装好新系统后，第一件事可能就是卸载 Windows Defender（Windows 安全中心） ，小白之前也分享过禁用或卸载的软件。之所以如此，大多是由于微软系统这一自带的杀毒软件，误报率很高，动不动就删除文件。这对于喜欢测试各类软件的人来说，非常不友好&hellip;
 - [Kindle 越狱后使用 File Browser 插件网页无线传输管理文件 & 压缩 TXT 文档体积方法](https://xiaoyaoyou109.github.io/post/kindle-filebrowser/): Kindle 电子书阅读器原生系统传输文件不便，以常用的邮箱和 USB 数据线传输来说。邮箱推送文件很多时候会发送失败（对文件格式和大小亦有要求），而用数据线则需要用电脑等设备辅助。因此，很多人选择给 kindle 越狱以增强功能，实现便捷管理设备文件等目的。Kindle 越狱成功并安装 KUAL 插件启动器后，安装 File Browser 插件即可通过网页便捷地管理 Kindle 上的文件了。&hellip;
 - [bookget 古籍电子书下载工具，支持 50+ 数字图书馆](https://xiaoyaoyou109.github.io/post/bookget/): 喜欢阅读收藏古籍的读者有福了！今天推荐一款可以下载50多个数字图书馆电子书，且提供了 Windows、Linux、MacOS 多平台支持的下载工具——bookget。 大家都知道，由于古籍年代久远，一般也不存在什么版权问题。世界上很多数字图书馆都会把古籍作为公益项目，在网站免费开放给公众在线阅读。不过有时我们可能更希望可以下载下来进行收藏，那怎么办呢？今天给大家介绍的这款下载器，就正好解决了这一&hellip;
 - [WinMerge 免费开源文件（夹）内容差异对比工具](https://xiaoyaoyou109.github.io/post/winmerge/): 说到文件内容对比工具，很多读者可能首先想到 Beyond Compare。不过 Beyond Compare 是一款收费软件，而小白今天给大家分享的是一款适用于 Windows 的开源免费差异对比及合并工具——WinMerge。 WinMerge 特性 WinMerge 对于确认以及合并项目版本之间&hellip;
+
+## 网站建设
+
+- [Gridea 等静态博客网站开启 Cloudflare 代理后如何优化配置？](https://xiaoyaoyou109.github.io/post/gridea-cloudflare/): 很多人选择使用静态博客，其中一个重要因素大概就是其支持 Serverless（无服务器 / 免服务器）静态托管建站。而为了将白嫖精神贯彻到底，也会同步使用赛博大善人 Cloudflare 提供的域名托管代理 &amp; Cloudflare Pages 等服务。 那么， 在网站启用了 Cloudflare CDN（小黄云）等相关服务后，适宜做哪些设置来完善站点功能呢？由于静态博客的 HTML、CSS、J&hellip;
