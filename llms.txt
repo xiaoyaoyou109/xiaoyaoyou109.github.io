@@ -19,4 +19,4 @@
 
 ## 能省会赚
 
-- [如何将支付宝赚钱红包码转换成方便推广的网址链接形式？](https://www.xbsq.net/post/alipay-hongbaoma-link‌/): 支付宝赏金红包大家应该都不陌生，小白之前也曾分享过。支付宝官方默认只有二维码和数字口令两种分享形式，而有时我们会在网上看到链接形式的，如： [`https://ulink.alipay.com/?scheme=alipays%3A%2F%2Fplatformapi%2Fstartapp%3FsaId%3D1000000&hellip;
+- [如何将支付宝赚钱红包码转换成方便推广的网址链接形式？](https://www.xbsq.net/post/alipay-hongbaoma-link/): 支付宝赏金红包大家应该都不陌生，小白之前也曾分享过。支付宝官方默认只有二维码和数字口令两种分享形式，而有时我们会在网上看到链接形式的，如： [`https://ulink.alipay.com/?scheme=alipays%3A%2F%2Fplatformapi%2Fstartapp%3FsaId%3D1000000&hellip;
