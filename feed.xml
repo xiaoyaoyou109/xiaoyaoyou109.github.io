@@ -2,16 +2,27 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>小白书签</title>
-    <link>https://xiaoyaoyou109.github.io/</link>
+    <link>https://www.xbsq.net/</link>
     <description>分享应用软件、网络资源等等</description>
     <language>zh-cn</language>
     <generator>Gridea Pro</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 08:50:51 +0800</lastBuildDate>
-    <atom:link href="https://xiaoyaoyou109.github.io/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <lastBuildDate>Sun, 27 Dec 2026 14:42:54 +0800</lastBuildDate>
+    <atom:link href="https://www.xbsq.net/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>如何将支付宝赚钱红包码转换成方便推广的网址链接形式？</title>
+      <link>https://www.xbsq.net/post/alipay-hongbaoma-link%E2%80%8C/</link>
+      <guid isPermaLink="true">https://www.xbsq.net/post/alipay-hongbaoma-link%E2%80%8C/</guid>
+      <pubDate>Sun, 27 Dec 2026 22:33:43 +0800</pubDate>
+      <description><![CDATA[<p>支付宝赏金红包大家应该都不陌生，<a href="https://www.1itao.com/alipayhb.html">小白之前也曾分享过</a>。支付宝官方默认只有二维码和数字口令两种分享形式，而有时我们会在网上看到链接形式的，如：</p>
+<p>[`https://ulink.alipay.com/?scheme=alipays%3A%2F%2Fplatformapi%2Fstartapp%3FsaId%3D1000000&hellip;</p>
+]]></description>
+      <category>Alipay</category>
+      <enclosure url="https://img.meituan.net/content/a1888a3146cedddb4920c6c2470af5ca8982.webp" length="0" type="image/webp"></enclosure>
+    </item>
     <item>
       <title>iPhone 苹果手机 iOS 免越狱降级下载安装 App Store 任意历史老旧版本应用</title>
-      <link>https://xiaoyaoyou109.github.io/post/ios-app-older-version/</link>
-      <guid isPermaLink="true">https://xiaoyaoyou109.github.io/post/ios-app-older-version/</guid>
+      <link>https://www.xbsq.net/post/ios-app-older-version/</link>
+      <guid isPermaLink="true">https://www.xbsq.net/post/ios-app-older-version/</guid>
       <pubDate>Sat, 19 Dec 2026 08:50:51 +0800</pubDate>
       <description><![CDATA[<p>许多有“强迫症”的人，看到苹果应用商店软件更新提示，就会忍不住点击“更新”。但软件升级后，不一定会更好用。相反，有时更新后，软件反而变得越来越臃肿卡顿，甚至由原来免费变成收费应用。那有没有后悔药呢？当然，下面就教大家怎么免越狱从 iOS App Store 下载任意版本号应用。</p>
 <h2 id="准备工具">准备工具</h2>
@@ -26,8 +37,8 @@
     </item>
     <item>
       <title>纯真IP地址数据库 v20261216 离线查询文件 QQWry.DAT 最版绿色版下载</title>
-      <link>https://xiaoyaoyou109.github.io/post/cz88-net/</link>
-      <guid isPermaLink="true">https://xiaoyaoyou109.github.io/post/cz88-net/</guid>
+      <link>https://www.xbsq.net/post/cz88-net/</link>
+      <guid isPermaLink="true">https://www.xbsq.net/post/cz88-net/</guid>
       <pubDate>Sat, 19 Dec 2026 08:07:31 +0800</pubDate>
       <description><![CDATA[<p>纯真从 2005 年开始发布免费的IP库。为中国互联网行业提供了高质量的网络空间地理数据库。纯真 IP 库创立至今已服务超过 16 万企业和软件开发者，在中国互联网发展历史上留下广泛的印迹。</p>
 <p>⌈纯真IP地址数据库⌋ 官方版拥有海量数据，不论是中国电信、中国联通、长城宽带等等，纯真 IP 数据库都能提供最新最准确的IP地址数据。它是一款简单实用的 IP 地址查询工具，通过该软件，您可以输入 IP &hellip;</p>
@@ -37,8 +48,8 @@
     </item>
     <item>
       <title>Gridea 等静态博客网站开启 Cloudflare 代理后如何优化配置？</title>
-      <link>https://xiaoyaoyou109.github.io/post/gridea-cloudflare/</link>
-      <guid isPermaLink="true">https://xiaoyaoyou109.github.io/post/gridea-cloudflare/</guid>
+      <link>https://www.xbsq.net/post/gridea-cloudflare/</link>
+      <guid isPermaLink="true">https://www.xbsq.net/post/gridea-cloudflare/</guid>
       <pubDate>Sat, 12 Dec 2026 17:27:44 +0800</pubDate>
       <description><![CDATA[<p>很多人选择使用静态博客，其中一个重要因素大概就是其支持 Serverless（无服务器 / 免服务器）静态托管建站。而为了将白嫖精神贯彻到底，也会同步使用赛博大善人 Cloudflare 提供的域名托管代理 &amp; Cloudflare Pages 等服务。</p>
 <p>那么， 在网站启用了 Cloudflare CDN（小黄云）等相关服务后，适宜做哪些设置来完善站点功能呢？由于静态博客的 HTML、CSS、J&hellip;</p>
@@ -49,8 +60,8 @@
     </item>
     <item>
       <title>MediaCreationTool &amp; DefenderUI：恢复卸载删除的 Windows 安全中心并让它更好用</title>
-      <link>https://xiaoyaoyou109.github.io/post/mediacreationtool-defenderui/</link>
-      <guid isPermaLink="true">https://xiaoyaoyou109.github.io/post/mediacreationtool-defenderui/</guid>
+      <link>https://www.xbsq.net/post/mediacreationtool-defenderui/</link>
+      <guid isPermaLink="true">https://www.xbsq.net/post/mediacreationtool-defenderui/</guid>
       <pubDate>Sat, 12 Dec 2026 02:14:16 +0800</pubDate>
       <description><![CDATA[<p>很多读者在电脑安装好新系统后，第一件事可能就是卸载 Windows Defender（Windows 安全中心） ，小白之前也分享过<a href="https://www.1itao.com/windows-defender-remover-disabler.html">禁用或卸载的软件</a>。之所以如此，大多是由于微软系统这一自带的杀毒软件，误报率很高，动不动就删除文件。这对于喜欢测试各类软件的人来说，非常不友好&hellip;</p>
 ]]></description>
@@ -59,8 +70,8 @@
     </item>
     <item>
       <title>Kindle 越狱后使用 File Browser 插件网页无线传输管理文件 &amp; 压缩 TXT 文档体积方法</title>
-      <link>https://xiaoyaoyou109.github.io/post/kindle-filebrowser/</link>
-      <guid isPermaLink="true">https://xiaoyaoyou109.github.io/post/kindle-filebrowser/</guid>
+      <link>https://www.xbsq.net/post/kindle-filebrowser/</link>
+      <guid isPermaLink="true">https://www.xbsq.net/post/kindle-filebrowser/</guid>
       <pubDate>Fri, 11 Dec 2026 16:17:22 +0800</pubDate>
       <description><![CDATA[<p>Kindle 电子书阅读器原生系统传输文件不便，以常用的邮箱和 USB 数据线传输来说。邮箱推送文件很多时候会发送失败（对文件格式和大小亦有要求），而用数据线则需要用电脑等设备辅助。因此，很多人选择给 kindle 越狱以增强功能，实现便捷管理设备文件等目的。Kindle 越狱成功并安装 KUAL 插件启动器后，安装 File Browser 插件即可通过网页便捷地管理 Kindle 上的文件了。&hellip;</p>
 ]]></description>
@@ -69,8 +80,8 @@
     </item>
     <item>
       <title>bookget 古籍电子书下载工具，支持 50+ 数字图书馆</title>
-      <link>https://xiaoyaoyou109.github.io/post/bookget/</link>
-      <guid isPermaLink="true">https://xiaoyaoyou109.github.io/post/bookget/</guid>
+      <link>https://www.xbsq.net/post/bookget/</link>
+      <guid isPermaLink="true">https://www.xbsq.net/post/bookget/</guid>
       <pubDate>Mon, 30 Nov 2026 21:09:43 +0800</pubDate>
       <description><![CDATA[<p>喜欢阅读收藏古籍的读者有福了！今天推荐一款可以下载50多个数字图书馆电子书，且提供了 Windows、Linux、MacOS 多平台支持的下载工具——bookget。</p>
 <p>大家都知道，由于古籍年代久远，一般也不存在什么版权问题。世界上很多数字图书馆都会把古籍作为公益项目，在网站免费开放给公众在线阅读。不过有时我们可能更希望可以下载下来进行收藏，那怎么办呢？今天给大家介绍的这款下载器，就正好解决了这一&hellip;</p>
@@ -81,8 +92,8 @@
     </item>
     <item>
       <title>WinMerge 免费开源文件（夹）内容差异对比工具</title>
-      <link>https://xiaoyaoyou109.github.io/post/winmerge/</link>
-      <guid isPermaLink="true">https://xiaoyaoyou109.github.io/post/winmerge/</guid>
+      <link>https://www.xbsq.net/post/winmerge/</link>
+      <guid isPermaLink="true">https://www.xbsq.net/post/winmerge/</guid>
       <pubDate>Sun, 29 Nov 2026 06:03:15 +0800</pubDate>
       <description><![CDATA[<p>说到文件内容对比工具，很多读者可能首先想到 <a href="https://www.1itao.com/beyond-compare.html">Beyond Compare</a>。不过 Beyond Compare 是一款收费软件，而小白今天给大家分享的是一款适用于 Windows 的开源免费差异对比及合并工具——WinMerge。</p>
 <h2 id="winmerge-特性">WinMerge 特性</h2>

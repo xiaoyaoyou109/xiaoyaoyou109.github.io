@@ -61,17 +61,17 @@
 
 
 <meta name="description" content="很多人选择使用静态博客，其中一个重要因素大概就是其支持 Serverless（无服务器 / 免服务器）静态托管建站。而为了将白嫖精神贯彻到底，也会同步使用赛博大善人 Cloudflare 提供的域名托管代理 &amp;amp; Cloudflare Pages 等服务。 那么， 在网站启用了 Cloudflare CDN（小黄云）等相关服务后，适宜做哪些设置来完善站点功能呢？由于静态博客的 HTML、CSS、J&amp;hellip;">
-<link rel="canonical" href="https://xiaoyaoyou109.github.io/post/gridea-cloudflare/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Gridea 等静态博客网站开启 Cloudflare 代理后如何优化配置？","url":"https://xiaoyaoyou109.github.io/post/gridea-cloudflare/","description":"很多人选择使用静态博客，其中一个重要因素大概就是其支持 Serverless（无服务器 / 免服务器）静态托管建站。而为了将白嫖精神贯彻到底，也会同步使用赛博大善人 Cloudflare 提供的域名托管代理 \u0026amp; Cloudflare Pages 等服务。 那么， 在网站启用了 Cloudflare CDN（小黄云）等相关服务后，适宜做哪些设置来完善站点功能呢？由于静态博客的 HTML、CSS、J\u0026hellip;","image":"https://img.alicdn.com/imgextra/i4/290936782/O1CN01x7YQY5pikwB1pIGZ_!!290936782.webp","datePublished":"2026-12-12T17:27:44+08:00","dateModified":"2026-12-12T17:27:44+08:00","author":{"@type":"Person","name":"xbsq","url":"https://xiaoyaoyou109.github.io/"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://xiaoyaoyou109.github.io/images/avatar.png"},"name":"小白书签"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://xiaoyaoyou109.github.io","name":"小白书签","position":1},{"@type":"ListItem","item":"https://xiaoyaoyou109.github.io/post/gridea-cloudflare/","name":"Gridea 等静态博客网站开启 Cloudflare 代理后如何优化配置？","position":2}]}</script>
+<link rel="canonical" href="https://www.xbsq.net/post/gridea-cloudflare/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Gridea 等静态博客网站开启 Cloudflare 代理后如何优化配置？","url":"https://www.xbsq.net/post/gridea-cloudflare/","description":"很多人选择使用静态博客，其中一个重要因素大概就是其支持 Serverless（无服务器 / 免服务器）静态托管建站。而为了将白嫖精神贯彻到底，也会同步使用赛博大善人 Cloudflare 提供的域名托管代理 \u0026amp; Cloudflare Pages 等服务。 那么， 在网站启用了 Cloudflare CDN（小黄云）等相关服务后，适宜做哪些设置来完善站点功能呢？由于静态博客的 HTML、CSS、J\u0026hellip;","image":"https://img.alicdn.com/imgextra/i4/290936782/O1CN01x7YQY5pikwB1pIGZ_!!290936782.webp","datePublished":"2026-12-12T17:27:44+08:00","dateModified":"2026-12-12T17:27:44+08:00","author":{"@type":"Person","name":"xbsq","url":"https://www.xbsq.net/"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://www.xbsq.net/images/avatar.png"},"name":"小白书签"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.xbsq.net","name":"小白书签","position":1},{"@type":"ListItem","item":"https://www.xbsq.net/post/gridea-cloudflare/","name":"Gridea 等静态博客网站开启 Cloudflare 代理后如何优化配置？","position":2}]}</script>
 <meta property="og:title" content="Gridea 等静态博客网站开启 Cloudflare 代理后如何优化配置？">
 <meta property="og:description" content="很多人选择使用静态博客，其中一个重要因素大概就是其支持 Serverless（无服务器 / 免服务器）静态托管建站。而为了将白嫖精神贯彻到底，也会同步使用赛博大善人 Cloudflare 提供的域名托管代理 &amp;amp; Cloudflare Pages 等服务。 那么， 在网站启用了 Cloudflare CDN（小黄云）等相关服务后，适宜做哪些设置来完善站点功能呢？由于静态博客的 HTML、CSS、J&amp;hellip;">
-<meta property="og:url" content="https://xiaoyaoyou109.github.io/post/gridea-cloudflare/">
+<meta property="og:url" content="https://www.xbsq.net/post/gridea-cloudflare/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="小白书签">
 <meta property="og:image" content="https://img.alicdn.com/imgextra/i4/290936782/O1CN01x7YQY5pikwB1pIGZ_!!290936782.webp">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:url" content="https://xiaoyaoyou109.github.io/post/gridea-cloudflare/">
+<meta name="twitter:url" content="https://www.xbsq.net/post/gridea-cloudflare/">
 <meta name="twitter:title" content="Gridea 等静态博客网站开启 Cloudflare 代理后如何优化配置？">
 <meta name="twitter:description" content="很多人选择使用静态博客，其中一个重要因素大概就是其支持 Serverless（无服务器 / 免服务器）静态托管建站。而为了将白嫖精神贯彻到底，也会同步使用赛博大善人 Cloudflare 提供的域名托管代理 &amp;amp; Cloudflare Pages 等服务。 那么， 在网站启用了 Cloudflare CDN（小黄云）等相关服务后，适宜做哪些设置来完善站点功能呢？由于静态博客的 HTML、CSS、J&amp;hellip;">
 <meta name="twitter:image" content="https://img.alicdn.com/imgextra/i4/290936782/O1CN01x7YQY5pikwB1pIGZ_!!290936782.webp">
@@ -583,6 +583,20 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <div id="search-source" hidden>
   
+    
+    <article
+      class="search-source-item"
+      data-link="/post/alipay-hongbaoma-link‌/"
+      data-date="2026-12-27"
+    >
+      <h3 class="search-source-title">如何将支付宝赚钱红包码转换成方便推广的网址链接形式？</h3>
+      <p class="search-source-abstract">
+        
+          支付宝赏金红包大家应该都不陌生，小白之前也曾分享过。支付宝官方默认只有二维码和数字口令两种分享形式，而有时我们会在网上看到链接形式的，如：
+[`https://ulink.alipay.com/...
+        
+      </p>
+    </article>
     
     <article
       class="search-source-item"
