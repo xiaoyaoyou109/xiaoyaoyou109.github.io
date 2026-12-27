@@ -62,7 +62,7 @@
 
 <meta name="description" content="很多人选择使用静态博客，其中一个重要因素大概就是其支持 Serverless（无服务器 / 免服务器）静态托管建站。而为了将白嫖精神贯彻到底，也会同步使用赛博大善人 Cloudflare 提供的域名托管代理 &amp;amp; Cloudflare Pages 等服务。 那么， 在网站启用了 Cloudflare CDN（小黄云）等相关服务后，适宜做哪些设置来完善站点功能呢？由于静态博客的 HTML、CSS、J&amp;hellip;">
 <link rel="canonical" href="https://www.xbsq.net/post/gridea-cloudflare/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Gridea 等静态博客网站开启 Cloudflare 代理后如何优化配置？","url":"https://www.xbsq.net/post/gridea-cloudflare/","description":"很多人选择使用静态博客，其中一个重要因素大概就是其支持 Serverless（无服务器 / 免服务器）静态托管建站。而为了将白嫖精神贯彻到底，也会同步使用赛博大善人 Cloudflare 提供的域名托管代理 \u0026amp; Cloudflare Pages 等服务。 那么， 在网站启用了 Cloudflare CDN（小黄云）等相关服务后，适宜做哪些设置来完善站点功能呢？由于静态博客的 HTML、CSS、J\u0026hellip;","image":"https://img.alicdn.com/imgextra/i4/290936782/O1CN01x7YQY5pikwB1pIGZ_!!290936782.webp","datePublished":"2026-12-12T17:27:44+08:00","dateModified":"2026-12-12T17:27:44+08:00","author":{"@type":"Person","name":"xbsq","url":"https://www.xbsq.net/"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://www.xbsq.net/images/avatar.png"},"name":"小白书签"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Gridea 等静态博客网站开启 Cloudflare 代理后如何优化配置？","url":"https://www.xbsq.net/post/gridea-cloudflare/","description":"很多人选择使用静态博客，其中一个重要因素大概就是其支持 Serverless（无服务器 / 免服务器）静态托管建站。而为了将白嫖精神贯彻到底，也会同步使用赛博大善人 Cloudflare 提供的域名托管代理 \u0026amp; Cloudflare Pages 等服务。 那么， 在网站启用了 Cloudflare CDN（小黄云）等相关服务后，适宜做哪些设置来完善站点功能呢？由于静态博客的 HTML、CSS、J\u0026hellip;","image":"https://img.alicdn.com/imgextra/i4/290936782/O1CN01x7YQY5pikwB1pIGZ_!!290936782.webp","datePublished":"2026-12-12T17:27:44+08:00","dateModified":"2026-12-27T16:30:11+08:00","author":{"@type":"Person","name":"xbsq","url":"https://www.xbsq.net/"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://www.xbsq.net/images/avatar.png"},"name":"小白书签"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.xbsq.net","name":"小白书签","position":1},{"@type":"ListItem","item":"https://www.xbsq.net/post/gridea-cloudflare/","name":"Gridea 等静态博客网站开启 Cloudflare 代理后如何优化配置？","position":2}]}</script>
 <meta property="og:title" content="Gridea 等静态博客网站开启 Cloudflare 代理后如何优化配置？">
 <meta property="og:description" content="很多人选择使用静态博客，其中一个重要因素大概就是其支持 Serverless（无服务器 / 免服务器）静态托管建站。而为了将白嫖精神贯彻到底，也会同步使用赛博大善人 Cloudflare 提供的域名托管代理 &amp;amp; Cloudflare Pages 等服务。 那么， 在网站启用了 Cloudflare CDN（小黄云）等相关服务后，适宜做哪些设置来完善站点功能呢？由于静态博客的 HTML、CSS、J&amp;hellip;">
@@ -323,6 +323,7 @@
 <h2 id="速度">速度</h2>
 <p><strong>设置 - 建议：</strong> 先把推荐的站点设置启用。</p>
 <p><strong>Smart Shield：</strong> 通过分层缓存减少回源次数，来提高缓存命中率。</p>
+<p><strong>Observability</strong> - <strong>数据分析</strong> - <strong>Web Analytics：</strong>如果您已使用其他统计工具（如 Google Analytics、百度统计或 Umami 等），可在“管理站点”中删除。</p>
 <h2 id="缓存"><strong>缓存</strong></h2>
 <p><strong>配置 - 浏览器缓存 TTL：</strong>“ <code>浏览器缓存 TTL</code>”用于指定缓存文件在访问者浏览器中保留的时长，延长过期时间可提高重复访问者的加载速度，比如可将默认的“4 小时”改为“1 天”。</p>
 <p><strong>配置 - Crawler Hints：</strong> 为博客添加 IndexNow 推送功能，方便 Bing、Yandex 等搜索引擎收录更新的网页。</p>
