@@ -6,6 +6,7 @@
 
 软件应用
 
+- [ScreenToGif v2.43.3 绿色单文件便携版，免费开源动态图片录制编辑工具](https://www.xbsq.net/post/screentogif/): ScreenToGif 是一款非常好用的免费 Gif 动画录制工具，使用 ScreenToGif， 可以轻松制作动图。它能够将屏幕任何区域及操作过程录制成 GIF 格式的动画图像，保存时还可以对 GIF 动图进行编辑。 ScreenToGif 功能 ScreenToGif 工具小巧好用，具有录制屏幕、录制摄像头、录制画板、编辑器等功能。软件编辑器功能非常强大，支持自定义 Gif 循环播放&hellip;
 - [iPhone 苹果手机 iOS 免越狱降级下载安装 App Store 任意历史老旧版本应用](https://www.xbsq.net/post/ios-app-older-version/): 许多有“强迫症”的人，看到苹果应用商店软件更新提示，就会忍不住点击“更新”。但软件升级后，不一定会更好用。相反，有时更新后，软件反而变得越来越臃肿卡顿，甚至由原来免费变成收费应用。那有没有后悔药呢？当然，下面就教大家怎么免越狱从 iOS App Store 下载任意版本号应用。 准备工具 下载（安装）以下三款 Windows 电脑软件： iOS旧版应用下载（iOS任意版本号APP&hellip;
 - [纯真IP地址数据库 v20261216 离线查询文件 QQWry.DAT 最版绿色版下载](https://www.xbsq.net/post/cz88-net/): 纯真从 2005 年开始发布免费的IP库。为中国互联网行业提供了高质量的网络空间地理数据库。纯真 IP 库创立至今已服务超过 16 万企业和软件开发者，在中国互联网发展历史上留下广泛的印迹。 ⌈纯真IP地址数据库⌋ 官方版拥有海量数据，不论是中国电信、中国联通、长城宽带等等，纯真 IP 数据库都能提供最新最准确的IP地址数据。它是一款简单实用的 IP 地址查询工具，通过该软件，您可以输入 IP &hellip;
 - [MediaCreationTool & DefenderUI：恢复卸载删除的 Windows 安全中心并让它更好用](https://www.xbsq.net/post/mediacreationtool-defenderui/): 很多读者在电脑安装好新系统后，第一件事可能就是卸载 Windows Defender（Windows 安全中心） ，小白之前也分享过禁用或卸载的软件。之所以如此，大多是由于微软系统这一自带的杀毒软件，误报率很高，动不动就删除文件。这对于喜欢测试各类软件的人来说，非常不友好&hellip;
